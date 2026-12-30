@@ -7,7 +7,7 @@
 适合：抖音评论采集做口碑和舆情分析、把竞品视频底下的评论批量导出到 Excel、把评论喂给 AI 归纳大家在夸什么、吐槽什么。
 
 [网页版：贴链接先看第一页评论](https://okdata.online/zh/tools/douyin-comments/?src=gh-douyin-comments-export) ·
-[注册拿 Key](https://okdata.online/zh/signup/?src=gh-douyin-comments-export)（新 key 自带 $0.20 试用额度） ·
+[注册拿 Key](https://okdata.online/zh/signup/?src=gh-douyin-comments-export)（新注册的账户一般自带 $0.20 试用额度） ·
 [评论接口文档](https://okdata.online/zh/apis/douyin/videos/comments/list/?src=gh-douyin-comments-export) ·
 [回复接口文档](https://okdata.online/zh/apis/douyin/comments/replies/list/?src=gh-douyin-comments-export) ·
 [English](#english)
@@ -171,7 +171,7 @@ python3 douyin_comments.py "https://www.douyin.com/video/<id>" "<another link>" 
 
 A page of about 20 comments is $0.0025, pay per call with no subscription; the script prints the most a run can cost before it starts
 and stops at `--budget`. Comments that repeat across pages are dropped. Without a key it prints the plan and where to sign up, and calls nothing.
-[Get a key](https://okdata.online/signup/?src=gh-douyin-comments-export): a new key comes with $0.20 of trial credit.
+[Get a key](https://okdata.online/signup/?src=gh-douyin-comments-export): a new account usually comes with $0.20 of trial credit.
 [Endpoint docs](https://okdata.online/apis/douyin/videos/comments/list/?src=gh-douyin-comments-export) ·
 [MCP server](https://okdata.online/mcp/?src=gh-douyin-comments-export)
 

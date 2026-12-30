@@ -133,7 +133,7 @@ class DouyinCommentsTest(unittest.TestCase):
     def test_no_key_and_dry_run_call_nothing_paid(self) -> None:
         code, log = self.run_tool(VID, key="")
         self.assertEqual(code, 2)
-        self.assertIn("新 key 自带 $0.20 试用额度", log)
+        self.assertIn("新注册的账户一般自带 $0.20 试用额度", log)
         self.assertIn("src=gh-douyin-comments-export", log)
         code, log = self.run_tool(VID, "--pages", "3", "--dry-run")
         self.assertEqual(code, 0)

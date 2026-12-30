@@ -356,7 +356,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     if args.dry_run:
         return 3 if over else 0
     if not key:
-        log(f"还没有 Key：到 {SIGN_UP} 注册，新 key 自带 $0.20 试用额度。")
+        log(f"还没有 Key：到 {SIGN_UP} 注册，新注册的账户一般自带 $0.20 试用额度。")
         log("拿到后 export OKDATA_API_KEY=okd_...（或写进 .env），再跑同一条命令。")
         return 2
     if over:

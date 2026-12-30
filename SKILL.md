@@ -27,7 +27,7 @@ Every call sends a new `Idempotency-Key` (kept when the same call is retried). T
 
 ## Steps
 
-1. Key: `OKDATA_API_KEY` in the environment, or a `.env` next to the script (copy `.env.example`). Never ask the user to paste a key into the chat, and never print it. Without a key the script prints the plan and the sign-up link (https://okdata.online/zh/signup/?src=gh-douyin-comments-export; a new key comes with $0.20 of trial credit) and calls nothing: pass that on.
+1. Key: `OKDATA_API_KEY` in the environment, or a `.env` next to the script (copy `.env.example`). Never ask the user to paste a key into the chat, and never print it. Without a key the script prints the plan and the sign-up link (https://okdata.online/zh/signup/?src=gh-douyin-comments-export; a new account usually comes with $0.20 of trial credit) and calls nothing: pass that on.
 2. Say the most the run can cost before running it: `python3 douyin_comments.py <videos> [options] --dry-run` prints it. If the most is over `--budget`, the script says so and stops with exit code 3: ask the user before raising `--budget`. Runs with `--all`, or `--replies` without `--reply-threads`, stop at `--budget`.
 3. Run one of:
    - `python3 douyin_comments.py "<link, share text or ID>"` (5 pages, about 100 comments)
